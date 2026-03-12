@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package calculator;
+
+// CalculatorService exposes arithmetic operations over gRPC.
+service CalculatorService {
+  // Square takes a number and returns its square.
+  rpc Square (SquareRequest) returns (SquareResponse);
+}
+
+// SquareRequest carries the number to be squared.
+message SquareRequest {
+  double num = 1;
+}
+
+// SquareResponse carries the squared result.
+message SquareResponse {
+  double result = 1;
+}

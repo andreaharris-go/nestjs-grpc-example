@@ -1,0 +1,14 @@
+{
+  "name": "nestjs-grpc-example",
+  "version": "1.0.0",
+  "description": "A learning example showing REST-to-gRPC communication with NestJS v11",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix apps/rest-api && npm install --prefix apps/grpc-server",
+    "build:all": "npm run build --prefix apps/rest-api && npm run build --prefix apps/grpc-server",
+    "start:grpc-server": "npm run start:dev --prefix apps/grpc-server",
+    "start:rest-api": "npm run start:dev --prefix apps/rest-api",
+    "start:grpc-server:prod": "npm run start:prod --prefix apps/grpc-server",
+    "start:rest-api:prod": "npm run start:prod --prefix apps/rest-api"
+  }
+}
